@@ -1,0 +1,5 @@
+services:
+  - type: static
+    name: bazi-site
+    buildCommand: echo "Static site"
+    staticPublishPath: .
